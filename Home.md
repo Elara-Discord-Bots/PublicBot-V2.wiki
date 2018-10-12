@@ -62,7 +62,9 @@ GIPHY API: [Click Here](https://developers.giphy.com/)
 
 Twitch API [Click Here](https://dev.twitch.tv/)
 
-Once you get all of your API Keys and your bot's token paste them into your `config.js` file [**JUST A WARNING IF YOU ARE PLANING ON HOSTING YOUR BOT ON A HOSTING SITE REMOVE THESE KEYS AND REPLACE IT WITH `process.env.APINAMEHERE` AND PUT YOUR KEYS IN YOUR SITE'S .env FILE OR CONFIG VAR ETC DON'T EVER GIVE OUT YOUR BOT'S TOKEN TO ANYONE(Are you wondering why? Answer to that is that is basically giving someone full access to your bot and all of the servers your bot is in)**]
+Once you get all of your API Keys and your bot's token paste them into your `config.js` file 
+
+[**JUST A WARNING IF YOU ARE PLANING ON HOSTING YOUR BOT ON A HOSTING SITE REMOVE THESE KEYS AND REPLACE IT WITH `process.env.APINAMEHERE` AND PUT YOUR KEYS IN YOUR SITE'S .env FILE OR CONFIG VAR ETC DON'T EVER GIVE OUT YOUR BOT'S TOKEN TO ANYONE(Are you wondering why? Answer to that is that is basically giving someone full access to your bot and all of the servers your bot is in)**]
 
 Once you have all of this done the only thing left to do now is run the bot and invite the bot to your server.
 
