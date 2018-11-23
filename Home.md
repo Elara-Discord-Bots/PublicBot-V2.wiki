@@ -74,6 +74,6 @@ If you have any errors or need help with the bot join the support server here
 
 <html>
   <p>
-    <a href="https://discord.gg/ExpAf64"><img src="https://canary.discordapp.com/api/guilds/499409162661396481/widget.png?style=banner2" alt="Join Discord Server"/></a>
+    <a href="https://discord.gg/qafHJ63"><img src="https://canary.discordapp.com/api/guilds/499409162661396481/widget.png?style=banner2" alt="Join Discord Server"/></a>
   </p>
 </html>
